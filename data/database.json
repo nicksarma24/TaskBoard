@@ -1,0 +1,41 @@
+{
+  "users": [
+    {
+      "id": "5fab9517-642e-447d-a550-4d593748185d",
+      "email": "nikkhil1356@gmail.com",
+      "password": "$2a$12$kITa2LBLK/Wc0383GUCpb.5iBn/HPs8DeIM9dElZWTTjhZapxEmj6",
+      "name": "Nikhil Sharma",
+      "createdAt": "2025-08-07T18:09:57.501Z"
+    },
+    {
+      "id": "b965acaf-7dcf-40e9-9e85-85491e2a343e",
+      "email": "nikhil.sharma@gmail.com",
+      "password": "$2a$12$Wb.tBAu.U6EwCDtj42d4AuV6PS7YQR6Ddd6yZ5BRny6aLHYShCvMq",
+      "name": "Nikhil Sharma",
+      "createdAt": "2025-08-08T08:10:03.009Z"
+    }
+  ],
+  "boards": [
+    {
+      "id": "84d83107-3092-4726-ab2e-d9fe0005ed0b",
+      "name": "Jira ticket",
+      "description": "Jiragrherteryeryer",
+      "createdAt": "2025-08-08T08:29:30.976Z",
+      "updatedAt": "2025-08-08T08:29:30.976Z",
+      "userId": "b965acaf-7dcf-40e9-9e85-85491e2a343e"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "6849bda8-0978-4a2f-a7a8-f72c843dbdee",
+      "title": "dsfsdsd",
+      "description": "asdfasdfsad",
+      "status": "pending",
+      "dueDate": "2025-09-05",
+      "createdAt": "2025-08-08T08:32:12.142Z",
+      "updatedAt": "2025-08-08T08:32:12.142Z",
+      "boardId": "84d83107-3092-4726-ab2e-d9fe0005ed0b",
+      "userId": "b965acaf-7dcf-40e9-9e85-85491e2a343e"
+    }
+  ]
+}
